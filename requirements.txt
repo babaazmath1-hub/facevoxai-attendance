@@ -1,0 +1,29 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core UI (st.space and icon_position require >=1.53.0; shortcut and text_alignment require >=1.52.0)
+streamlit>=1.53.0
+
+# Utilities (NumPy <2.0 avoids known binary incompatibilities with resemblyzer/legacy wheels)
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+
+# Face Recognition
+dlib-bin>=20.0.0
+face_recognition_models>=0.3.0
+setuptools<70.0.0
+
+# Database & Auth
+supabase>=2.0.0
+bcrypt>=4.0.0
+
+# QR & Image Processing
+segno>=1.6.0
+pillow>=10.0.0
+
+# Audio & Voice Processing (CPU-only PyTorch via extra-index-url above)
+torch>=2.0.0
+librosa>=0.10.0
+resemblyzer>=0.1.4
+
+# Visualization
+plotly>=5.18.0
